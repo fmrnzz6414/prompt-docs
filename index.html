@@ -4,9 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- セキュリティ設定：外部との通信・外部ファイルの読み込みをすべて禁止しています（AIにも直接は送りません） -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <title>資料づくり指示メーカー</title>
+<!-- アイコン：パソコンのタブは埋め込み画像、スマホのホーム画面は同じフォルダの画像（icon-180.png・icon-192.png） -->
+<link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAD50lEQVR4AeyYW08TQRTHZ2bvu71gqbU1igIagSoCEQWNxuizb7767Js++Oo38Nv44pu+GO9XojVG8EaiJApeAk1ruzOeLYSUENjpnJYtoZN/ttvdmXPO75yZzm7Z8evz21qMbPPWAYi6gJ0KdCqAzEADU0g0uyFDXx4uBRBEzn3Cq4JXhP+vOQJTYFBwML4citpRCoAITkjFMEqWuWRZRcvECSyAjCLhReGXifAxDOEAYF0I34tVh894Yxe6Al3sGsOoZmTkfGJgzHC9EscxhAMElRXcMLgT1y4NetcmEkhdHY9PHrS9hJHri+UnkraNYpABEIRAGWAWkX1xlu82kBrLmJcPO1mXQmriu4yB8ZhtlpXrIAMQxA/O4KN2bMJBYzRmrrjuzrrDZxOup8iwYqUJQSFMxFPW0KmEZakwtAUAsCe7raGTMccp8Wqpod+ldgEAhlTWOXa6y4tXauuBw7KDi6FqIwCINZ4yB8fjtv0PdkzJJddeAMCQTFsHh2zhV0iwe8KFEEUDYGnkyhHr5gm7XjdGnXN7dUYJ7A+aBgDw8x0SPdyOBoBRmnSMdMyq1/6keanfncwZjBKmwRKQWgYNAJDWN52RtFMLSUilHyKq9YbPxgUpWiqVfy8WkSpXKqvOKaWMBjv06pXQE3UAKPCDl28eTxUwejJVmJ37ERrlJh3UATTGTo/kzyA1mu/JZjaJL/SWOgCY9hw75joYeY5jGjqYUhYKQNlrEwfuYICqz+89fX3n/lOkpme/YQqiXgHG6GBvz8iRPqQyqa6IACjNpnfldncjlfDcaAAwXps4Vn0KNTEIjCl1ANiJ30x/fvV+Bqm5+V8RAXDBOfexDWwE/3coM6hXQNfY0cO9owOHcOrPpVPK0cNAdYBgMDw8MmyjtLHHT/BbLxRAvaGoztUB4H1g/vffuZ8LSBVLJQy8OgAXYurDp7czX5H69mMhGgCNsYnhwcnjWB3I7YkGALw6lunaFlKGroEpZalPoc1cbuG9HQxQ9fndxy83eRl4NPVuCyqhXgHG6EDv/nz/gY3Uty/X3gCU7s2ke3KZjZRJod5UJOHVKyDpoNXdOgCtznCY/R1SgZUnXtRzb1gq196nspmV6QdxQzeNCHJ7pnTr2WJLdfdrmXP4b12Ddw1KwfVasHXfILJ119ZdAFtLi9rnwtLzZ3/uP1xoqV69+PP++WKlqhO5IoQDUEoJ06oVY3aafCzwjwXRan3/QplmERoeGyFEqhNUgDCd6jbTXWa0WLpDg+hhClGIL1RSAGCFBo1Rpm2FKANv4FRGsgAytiLp0wGIJO11TjsVqEtGJKedCmDTjh3/HwAA//+GY6x6AAAABklEQVQDAMtiGYwjc3s0AAAAAElFTkSuQmCC">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
 <style>
 :root{
   --bg:#f5f6f8;--card:#fff;--text:#1d2330;--muted:#667085;--line:#e3e6eb;--head:#f0f2f5;
@@ -152,7 +156,7 @@ footer a{color:var(--accent)}
 (() => {
 'use strict';
 const PROMO = { url: '', label: '高機能版はこちら' };
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 const TOOL='prompt-docs:';
 /* ===== 共通部品（資料づくり指示メーカー／スライド指示メーカー） ===== */
 const KIT='ai-prompt-kit:';          // 2つのツールで共有する設定（テーマのお気に入り・ブランド・伏せ字リスト）
