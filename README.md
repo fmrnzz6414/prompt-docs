@@ -48,8 +48,7 @@ Chrome / Edge の最新版で動作を確認しています。PDFは読み込め
 
 ## 関連リンク
 
-- 姉妹ツール：スライド指示メーカー **https://fmrnzz6414.github.io/prompt-docs/**
-  　　　　　　（デザインテーマ・ブランド設定・伏せ字リストを共有します）
+- 姉妹ツール：スライド指示メーカー **https://fmrnzz6414.github.io/prompt-docs/** （デザインテーマ・ブランド設定・伏せ字リストを共有します）
 - 作品一覧（Notion）：https://unmarred-tailor-a76.notion.site/41e82b7a5046815d92c5caa2932b3dae?p=43382b7a50468119a115f1709e3e6778&pm=s
 - 高機能版：準備中
 
